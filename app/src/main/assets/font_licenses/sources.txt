@@ -1,0 +1,9 @@
+The bundled fonts are static instances of the Google Fonts variable originals,
+at normal width and weights 400 (Regular) and 500 (Medium). The corresponding
+SIL Open Font License notices are included in this directory.
+
+Noto Serif 2.015:
+https://github.com/google/fonts/tree/49af86b54514f1390e126f3139ced33824f5d72e/ofl/notoserif
+
+Noto Serif Georgian 2.003:
+https://github.com/google/fonts/tree/270f645c831289ee61001e8b6124e484cdbd3741/ofl/notoserifgeorgian
